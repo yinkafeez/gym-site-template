@@ -1,0 +1,113 @@
+.footerSection {
+  background: #000000;
+  padding-top: 50px;
+}
+
+.fsAbout {
+  margin-bottom: 30px;
+}
+
+.fsAbout .faLogo {
+  margin-bottom: 30px;
+}
+
+a {
+  text-decoration: none;
+}
+.fsAbout .faLogo a {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.fsAbout p {
+  line-height: 26px;
+  color: #c4c4c4;
+}
+
+.faSocial a {
+  font-size: 14px;
+  color: #c4c4c4;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.faSocial a:last-child {
+  margin-right: 0;
+  text-decoration: none;
+}
+
+.fsWidget {
+  margin-bottom: 30px;
+}
+
+.fsWidget h4 {
+  color: #ffffff;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.fsWidget ul li {
+  list-style: none;
+}
+
+.fsWidget ul li a {
+  font-size: 14px;
+  color: #c4c4c4;
+  line-height: 30px;
+  text-decoration: none;
+}
+
+.fwRecent {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.fwRecent:last-child {
+  padding-bottom: 0;
+  border: none;
+}
+
+.fwRecent h6 {
+  margin-bottom: 6px;
+}
+
+.fwRecent h6 a {
+  color: #c4c4c4;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+
+.fwRecent ul li {
+  font-size: 12px;
+  color: #4d4d4d;
+  display: inline-block;
+  margin-right: 25px;
+  position: relative;
+}
+
+.fwRecent ul li:last-child:after {
+  display: none;
+}
+
+.fwRecent ul li:after {
+  position: absolute;
+  right: -16px;
+  top: 0;
+  content: "|";
+}
+
+.copyrightText {
+  font-size: 14px;
+  color: var(--color-text-gray);
+  letter-spacing: 0.5px;
+  border-top: 1px solid #1a1a1a;
+  padding: 25px 0;
+  margin-top: 15px;
+}
+
+.copyrightText a,
+.copyrightText .icon {
+  color: var(--color-primary);
+  text-decoration: none;
+}

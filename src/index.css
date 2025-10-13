@@ -1,0 +1,39 @@
+:root {
+  --font-primary: "Muli", sans-serif;
+  --font-secondary: "Oswald", sans-serif;
+
+  /* Brand Colors */
+  --color-primary: #c4d600;
+  --color-accent: #111111;
+  --color-accent-alt: #444444;
+
+  /* Text Colors */
+  --color-text-dark: #111111;
+  --color-text-gray: #a9a9a9;
+  --color-text-light: #ffffff;
+
+  /* Backgrounds */
+  --color-bg-dark: #000000;
+  --color-bg-darker: #1a1a1a;
+  --color-bg-gray: #2e2e2e;
+  --color-surface: #ffffff;
+
+  /* Borders and Highlights */
+  --color-border-gray: #3a3a3a;
+  --color-highlight: #c4d600;
+  --color-muted: #cccccc;
+  --color-link-hover: #c4d600;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: var(--font-secondary);
+  -webkit-font-smoothing: antialiased;
+}

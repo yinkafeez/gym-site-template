@@ -1,0 +1,144 @@
+.pricingSection {
+  background: #151515;
+  padding-bottom: 4.5rem;
+  padding-top: 4.8rem;
+}
+.sectionTitle {
+  margin-bottom: 2.5rem;
+
+  text-align: center;
+}
+
+.sectionTitle span {
+  font-size: 16px;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.sectionTitle h2 {
+  color: var(--color-text-light);
+  font-size: 32px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-top: 8px;
+}
+
+.sectionTitle {
+  margin-bottom: 56px;
+}
+
+.psItem {
+  text-align: center;
+  padding: 40px 30px 52px;
+  border: 1px solid #464646;
+  -webkit-transform: skewY(-4deg);
+  -ms-transform: skewY(-4deg);
+  transform: skewY(-4deg);
+  -webkit-transition: all 0.5s;
+  -o-transition: all 0.5s;
+  transition: all 0.5s;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.psItem:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+}
+
+.psItem:hover h3 {
+  color: #111111;
+}
+
+.psItem:hover .piPrice span {
+  color: #444444;
+}
+
+.psItem:hover ul li {
+  color: #111111;
+  font-weight: 600;
+}
+
+.psItem:hover .pricingBtn {
+  background: var(--color-primary);
+}
+
+.psItem:hover .thumbIcon {
+  opacity: 1;
+  visibility: visible;
+}
+
+.psItem h3 {
+  font-size: 28px;
+  color: #ffffff;
+  font-weight: 600;
+  margin-bottom: 16px;
+  -webkit-transform: skewY(4deg);
+  -ms-transform: skewY(4deg);
+  transform: skewY(4deg);
+}
+
+.psItem .piPrice {
+  margin-bottom: 30px;
+  -webkit-transform: skewY(4deg);
+  -ms-transform: skewY(4deg);
+  transform: skewY(4deg);
+}
+
+.psItem .piPrice h2 {
+  font-size: 4rem;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.psItem .piPrice span {
+  color: var(--color-muted);
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.psItem ul {
+  margin-bottom: 40px;
+  -webkit-transform: skewY(4deg);
+  -ms-transform: skewY(4deg);
+  transform: skewY(4deg);
+}
+
+.psItem ul li {
+  font-size: 14px;
+  color: var(--color-muted);
+  line-height: 32px;
+  list-style: none;
+}
+
+.pricingBtn {
+  display: block;
+  background: #333333;
+  -webkit-transform: skewY(4deg);
+  -ms-transform: skewY(4deg);
+  transform: skewY(4deg);
+  text-decoration: none;
+
+  font-size: 14px;
+  padding: 17px 30px 16px;
+  color: var(--color-text-light);
+  line-height: normal;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.thumbIcon {
+  font-size: 48px;
+  color: var(--color-primary);
+  position: absolute;
+  left: 50px;
+  bottom: 120px;
+  -webkit-transform: skewY(4deg);
+  -ms-transform: skewY(4deg);
+  transform: skewY(4deg);
+  opacity: 0;
+  visibility: hidden;
+}
